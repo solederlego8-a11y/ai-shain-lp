@@ -264,5 +264,17 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://solederlego8-a11y.github.io/ai-shain-lp/blog/seikyu-hakko-nyukin-kakunin-shikumi.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://solederlego8-a11y.github.io/ai-shain-lp/blog/ai-donyu-consul-hiyou-naiwake.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
 
