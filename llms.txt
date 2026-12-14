@@ -1,17 +1,20 @@
 # AI社員
 
-> 建設業・製造業など中小企業向けのAI業務自動化サービス。採用・発信の自動化に加え、日報・見積書・問い合わせ一次対応・転記入力などの定型業務をAIで自動化する。最短14営業日で導入。運営：編集部。最終更新日：2026-11-16。
+> 中小企業向けAI活用支援サービス。ChatGPT等を入れたのに現場で使われていない会社向けの「AI活用 もったいない診断」（49,800円・税抜／2週間）を入口に、1業務の内製化支援（120,000円／4週間）、AI社員による定型業務の代行（初期25万円〜＋月額30,000円〜）へ段階的に進める。対象は専門工事・総合建設・製造・運送倉庫・設備メンテナンス等の中小企業。運営：フォローズ。
 
 ## 主要ページ
 
-- [トップ](https://solederlego8-a11y.github.io/ai-shain-lp/)
-- [資料](https://solederlego8-a11y.github.io/ai-shain-lp/materials.html)
+- [トップ](https://solederlego8-a11y.github.io/ai-shain-lp/): サービス概要・料金・FAQ
+- [専門工事特化版 診断](https://solederlego8-a11y.github.io/ai-shain-lp/industry/senmon-koji.html): 見積・日報・安全書類の下書き
+- [総合建設特化版 診断](https://solederlego8-a11y.github.io/ai-shain-lp/industry/sogo-kensetsu.html): 見積・日報・協力会社連絡
+- [製造業特化版 診断](https://solederlego8-a11y.github.io/ai-shain-lp/industry/seizo.html): 見積返信・納期回答・日報転記
+- [運送倉庫特化版 診断](https://solederlego8-a11y.github.io/ai-shain-lp/industry/unso-soko.html): 運行日報・荷主連絡・請求処理
+- [設備メンテナンス特化版 診断](https://solederlego8-a11y.github.io/ai-shain-lp/industry/setsubi-maintenance.html): 点検報告書・定期点検リマインド
+- [サービス資料](https://solederlego8-a11y.github.io/ai-shain-lp/materials.html)
 - [ブログ](https://solederlego8-a11y.github.io/ai-shain-lp/blog/)
 
-## 記事（代表）
+## 料金（すべて税抜）
 
-- [AI社員 制作ガイド](https://solederlego8-a11y.github.io/ai-shain-lp/blog/ai-shain-seisaku-guide.html)
-- [建設・製造のSNS採用](https://solederlego8-a11y.github.io/ai-shain-lp/blog/kensetsu-seizo-sns-saiyo.html)
-- [AIで業務を自動化する方法](https://solederlego8-a11y.github.io/ai-shain-lp/blog/ai-gyomu-jidoka.html)
-- [問い合わせ一次対応のAI自動化](https://solederlego8-a11y.github.io/ai-shain-lp/blog/toiawase-ichiji-taiou-ai-jidoka.html)
-- [建設業の日報をAIで自動化](https://solederlego8-a11y.github.io/ai-shain-lp/blog/kensetsu-nippo-ai-jidoka.html)
+- AI活用 もったいない診断: 49,800円／2週間（棚卸し＋効果測定＋1業務の設計図。診断後30日以内に次の段階へ進む場合は全額差し引き）
+- 1業務 内製化支援: 120,000円／4週間
+- AI社員（代行）: 初期250,000円〜（キャンペーン中）＋月額30,000円〜
