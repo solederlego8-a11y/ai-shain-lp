@@ -1507,6 +1507,7 @@ t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElem
     </ul>
     <p class="note center" style="margin-top:16px;">進め方：ヒアリング60分（オンライン可）→ 診断（約10日）→ 報告会60分<br>診断後30日以内に内製化支援またはAI社員へ進む場合、診断料49,800円は全額差し引きます。<br>※ 本診断は現状の可視化と設計を行うもので、売上や削減効果を保証するものではありません。セキュリティ点検は一般的な運用チェックであり、専門監査ではありません。まだAIを何も入れていない場合は、棚卸しの代わりに「最初に手をつける1業務の選定」を中心に行います。診断だけでの終了も可能です。</p>
     <div class="cta-row center" style="justify-content:center;margin-top:20px;">
+      <a class="btn btn-primary" href="#apply-diagnosis" data-cta-location="diagnosis">もったいない診断を申し込む（49,800円・税抜／2週間）</a>
       <a class="btn btn-primary" href="#contact" data-evt="click_cta_diagnosis">30分無料ヒアリングを申し込む</a>
       <a class="btn btn-ghost" href="#pricing" data-evt="view_pricing_from_diagnosis">料金の階段を見る</a>
     </div>
@@ -1703,7 +1704,7 @@ t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElem
     <div style="max-width:900px;margin:24px auto;background:#F5F6FA;border:1px solid #E3E6EE;border-radius:14px;padding:20px;">
       <h3 style="margin-top:0;">導入の階段（ステップ料金）</h3>
       <ul>
-        <li><b>STEP 0 診断：</b> AI活用 もったいない診断 — <b>49,800円</b>／2週間（棚卸し＋効果測定＋1業務の設計図）</li>
+        <li><b>STEP 0 診断：</b> AI活用 もったいない診断 — <b>49,800円</b>／2週間（棚卸し＋効果測定＋1業務の設計図）<a href="#apply-diagnosis" data-cta-location="pricing" style="font-weight:700">→ 診断を申し込む</a></li>
         <li><b>STEP 1 内製化支援：</b> 1業務を社員が回せる状態にする — <b>120,000円</b>／4週間・週1回伴走（手順書・プロンプト集つき）</li>
         <li><b>STEP 2 AI社員（代行）：</b> 回しきれない業務の代行構築＋運用 — 初期250,000円〜（キャンペーン中）＋下記プランの月額</li>
       </ul>
@@ -2202,6 +2203,105 @@ const startedAt=Date.now();const slowTimer=setTimeout(()=>{submitBtn.textContent
 
 </section>
 </main>
+
+<section class="section" id="apply-diagnosis">
+<div class="container" style="max-width:760px">
+<p class="eyebrow">Apply</p>
+<h2>AI活用 もったいない診断を申し込む</h2>
+<p class="lead">49,800円（税抜）／2週間。送信時点ではお支払いは発生しません。内容を確認のうえ、担当者より営業日2日以内に進め方とお支払い方法をご連絡します。</p>
+<form id="diagForm" novalidate>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<p><label>会社名<span class="req">*</span><br><input type="text" name="company" required style="width:100%;padding:12px;border:1px solid var(--line,#E3E6EE);border-radius:8px"></label></p>
+<p><label>ご担当者名<span class="req">*</span><br><input type="text" name="name" required style="width:100%;padding:12px;border:1px solid var(--line,#E3E6EE);border-radius:8px"></label></p>
+<p><label>メールアドレス<span class="req">*</span><br><input type="email" name="email" required style="width:100%;padding:12px;border:1px solid var(--line,#E3E6EE);border-radius:8px"></label></p>
+<p><label>業種（任意）<br><select name="industry" style="width:100%;padding:12px;border:1px solid var(--line,#E3E6EE);border-radius:8px;background:#fff">
+<option value="">選択してください（任意）</option>
+<option value="専門工事">専門工事</option>
+<option value="総合建設">総合建設</option>
+<option value="製造業">製造業</option>
+<option value="運送・倉庫">運送・倉庫</option>
+<option value="設備メンテナンス">設備メンテナンス</option>
+<option value="その他">その他</option>
+</select></label></p>
+<p><label>従業員数<span class="req">*</span><br>
+<label class="rad"><input type="radio" name="employees" value="-20" required>20名以下</label>
+<label class="rad"><input type="radio" name="employees" value="21-100">21〜100名</label>
+<label class="rad"><input type="radio" name="employees" value="101-300">101〜300名</label>
+<label class="rad"><input type="radio" name="employees" value="301-">301名以上</label>
+</label></p>
+<p><label>現在のAI利用状況・気になっている業務（任意）<br><textarea name="message" rows="5" style="width:100%;padding:12px;border:1px solid var(--line,#E3E6EE);border-radius:8px"></textarea></label></p>
+<p style="font-size:13px;color:var(--muted,#5A6378)">送信することで<a href="#privacy">プライバシーポリシー</a>に同意したものとみなします。</p>
+<p id="diagFormError" hidden style="color:#c0392b;font-size:14px;background:#fdecea;border:1px solid #f5c6cb;border-radius:8px;padding:10px 12px">送信に失敗しました。通信環境をご確認のうえ、もう一度お試しください。</p>
+<p><button type="submit" class="btn btn-primary" id="diagSubmitBtn">この内容で申し込む</button></p>
+</form>
+<div id="diagThanks" hidden style="background:#EEF3FF;padding:32px;border-radius:14px;text-align:center">
+<h2 style="color:#0B5FFF">送信ありがとうございます</h2>
+<p>担当者より営業日2日以内にご連絡します。</p>
+</div>
+<p class="note">※ 価格は税抜です。診断後30日以内に内製化支援またはAI社員へ進む場合、診断料49,800円は全額差し引きます。</p>
+</div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+document.querySelectorAll('[data-cta-location]').forEach(a=>{a.addEventListener('click',()=>{if(window.gtag)gtag('event','cta_click',{location:a.getAttribute('data-cta-location'),page_path:location.pathname});});});
+const form=document.getElementById('diagForm'); if(!form) return;
+const thanks=document.getElementById('diagThanks');
+let started=false;
+form.addEventListener('focusin',()=>{if(!started){started=true;if(window.gtag)gtag('event','form_start',{form_name:'diagnosis_apply_top',page_path:location.pathname});}});
+form.addEventListener('submit',e=>{
+e.preventDefault();
+const fd=new FormData(form);
+if(fd.get('_honey')){return;}
+const req=form.querySelectorAll('[required]');
+for(const el of req){ if(el.type==='radio'){ continue;} if(!el.checkValidity()){ el.reportValidity(); return;}}
+if(!fd.get('employees')){ alert('従業員数を選択してください'); return;}
+const submitBtn=document.getElementById('diagSubmitBtn');
+const errBox=document.getElementById('diagFormError');
+if(errBox) errBox.hidden=true;
+if(submitBtn){ submitBtn.disabled=true; submitBtn.textContent='送信中…（最大1分ほどかかる場合があります）';}
+const startedAt=Date.now();const slowTimer=setTimeout(()=>{submitBtn.textContent='送信中です。このまま画面を閉じずにお待ちください…';},15000);
+const empLabel={'-20':'20名以下','21-100':'21〜100名','101-300':'101〜300名','301-':'301名以上'};
+const payload={
+'希望プラン':'AI活用 もったいない診断 49,800円（トップページから）',
+'会社名':fd.get('company')||'',
+'ご担当者名':fd.get('name')||'',
+'メールアドレス':fd.get('email')||'',
+'業種':fd.get('industry')||'未選択',
+'従業員数':empLabel[fd.get('employees')]||fd.get('employees')||'',
+'お問い合わせ内容':fd.get('message')||'',
+'_subject':'もったいない診断の申し込み（トップページ）',
+'_template':'table',
+'_captcha':'false'
+};
+const ep='https://formsubmit.co/ajax/'+['naoren.38','gmail.com'].join('@');
+fetch(ep,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)})
+.then(r=>r.json())
+.then(d=>{
+if(d&&(d.success===true||d.success==='true')){clearTimeout(slowTimer);if(window.gtag)gtag('event','form_response_time',{value:Math.round((Date.now()-startedAt)/1000),page_path:location.pathname});
+form.hidden=true; thanks.hidden=false; if(window.gtag)gtag('event','generate_lead',{currency:'JPY',value:49800,item_name:'AI活用 もったいない診断（トップ）',page_path:location.pathname});
+}else{ throw new Error((d&&d.message)||'send failed');}
+})
+.catch(()=>{clearTimeout(slowTimer);
+if(submitBtn){ submitBtn.disabled=false; submitBtn.textContent='この内容で申し込む';}
+const lines=[
+'希望プラン: AI活用 もったいない診断 49,800円（トップページから）',
+'会社名: '+(fd.get('company')||''),
+'ご担当者名: '+(fd.get('name')||''),
+'メールアドレス: '+(fd.get('email')||''),
+'業種: '+(fd.get('industry')||'未選択'),
+'従業員数: '+(empLabel[fd.get('employees')]||fd.get('employees')||''),
+'お問い合わせ内容: '+(fd.get('message')||'')
+];
+const mailto='mailto:'+['naoren.38','gmail.com'].join('@')+'?subject='+encodeURIComponent('もったいない診断の申し込み（トップページ）')+'&body='+encodeURIComponent(lines.join('\n'));
+if(errBox){
+errBox.hidden=false;
+errBox.innerHTML='送信サーバーが応答しませんでした。お手数ですが、<a href="'+mailto+'" style="font-weight:700;color:#0B5FFF;text-decoration:underline">こちらからメールでお申し込み</a>いただくか、時間をおいて再度お試しください。';
+errBox.scrollIntoView({block:'center',behavior:'smooth'});
+}else{ location.href=mailto;}
+});
+});
+});
+</script>
 
 <footer class="site-footer merged-footer">
   <div class="merged-footer-grid">
