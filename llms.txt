@@ -10,6 +10,11 @@
 - [製造業特化版 診断](https://solederlego8-a11y.github.io/ai-shain-lp/industry/seizo.html): 見積返信・納期回答・日報転記
 - [運送倉庫特化版 診断](https://solederlego8-a11y.github.io/ai-shain-lp/industry/unso-soko.html): 運行日報・荷主連絡・請求処理
 - [設備メンテナンス特化版 診断](https://solederlego8-a11y.github.io/ai-shain-lp/industry/setsubi-maintenance.html): 点検報告書・定期点検リマインド
+- [問い合わせ対応の型化](https://solederlego8-a11y.github.io/ai-shain-lp/services/toiawase-kata.html): 49,800円（税抜）／2週間
+- [見積・日報の下書き自動化](https://solederlego8-a11y.github.io/ai-shain-lp/services/mitsumori-nippo.html): 120,000円（税抜）／4週間
+- [DM送信代行](https://solederlego8-a11y.github.io/ai-shain-lp/services/dm-daiko.html): 月額50,000円（税抜）
+- [リスト営業代行](https://solederlego8-a11y.github.io/ai-shain-lp/services/list-eigyo-daiko.html): 月額50,000円（税抜）
+- [モニター募集代行](https://solederlego8-a11y.github.io/ai-shain-lp/services/monitor-boshu-daiko.html): 1件30,000円（税抜）
 - [サービス資料](https://solederlego8-a11y.github.io/ai-shain-lp/materials.html)
 - [ブログ](https://solederlego8-a11y.github.io/ai-shain-lp/blog/)
 
@@ -18,3 +23,9 @@
 - AI活用 もったいない診断: 49,800円／2週間（棚卸し＋効果測定＋1業務の設計図。診断後30日以内に次の段階へ進む場合は全額差し引き）
 - 1業務 内製化支援: 120,000円／4週間
 - AI社員（代行）: 初期250,000円〜（キャンペーン中）＋月額30,000円〜
+
+- 問い合わせ対応の型化: 49,800円／2週間
+- 見積・日報の下書き自動化: 120,000円／4週間
+- DM送信代行: 月額50,000円（送信先は毎回事前承認制）
+- リスト営業代行: 月額50,000円（送信先は毎回事前承認制）
+- モニター募集代行: 1件30,000円（送付先は事前承認制）
