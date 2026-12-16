@@ -1459,7 +1459,8 @@ if(!fd.get('employees')){ alert('従業員数を選択してください'); retu
 const submitBtn=document.getElementById('submitBtn');
 const errBox=document.getElementById('formError');
 if(errBox) errBox.hidden=true;
-if(submitBtn){ submitBtn.disabled=true; submitBtn.textContent='送信中…';}
+if(submitBtn){ submitBtn.disabled=true; submitBtn.textContent='送信中…（最大1分ほどかかる場合があります）';}
+const startedAt=Date.now();const slowTimer=setTimeout(()=>{submitBtn.textContent='送信中です。このまま画面を閉じずにお待ちください…';},15000);
 const empLabel={'-20':'20名以下','21-100':'21〜100名','101-300':'101〜300名','301-':'301名以上'};
 const payload={
 '希望プラン':'AI活用 もったいない診断（運送・倉庫特化版）49,800円',
@@ -1477,11 +1478,11 @@ const ep='https://formsubmit.co/ajax/'+['naoren.38','gmail.com'].join('@');
 fetch(ep,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)})
 .then(r=>r.json())
 .then(d=>{
-if(d&&(d.success===true||d.success==='true')){
+if(d&&(d.success===true||d.success==='true')){clearTimeout(slowTimer);if(window.gtag)gtag('event','form_response_time',{value:Math.round((Date.now()-startedAt)/1000),page_path:location.pathname});
 form.hidden=true; thanks.hidden=false; if(window.gtag)gtag('event','generate_lead',{currency:'JPY',value:49800,item_name:'AI活用 もったいない診断（運送・倉庫特化版）',page_path:location.pathname}); window.scrollTo({top:0,behavior:'smooth'});
 }else{ throw new Error((d&&d.message)||'send failed');}
 })
-.catch(()=>{
+.catch(()=>{clearTimeout(slowTimer);
 if(submitBtn){ submitBtn.disabled=false; submitBtn.textContent='この内容で申し込む';}
 const lines=[
 '希望プラン: AI活用 もったいない診断（運送・倉庫特化版）49,800円',
