@@ -1478,7 +1478,7 @@ fetch(ep,{method:'POST',headers:{'Content-Type':'application/json',Accept:'appli
 .then(r=>r.json())
 .then(d=>{
 if(d&&(d.success===true||d.success==='true')){
-form.hidden=true; thanks.hidden=false; window.scrollTo({top:0,behavior:'smooth'});
+form.hidden=true; thanks.hidden=false; if(window.gtag)gtag('event','generate_lead',{currency:'JPY',value:49800,item_name:'AI活用 もったいない診断（専門工事特化版）',page_path:location.pathname}); window.scrollTo({top:0,behavior:'smooth'});
 }else{ throw new Error((d&&d.message)||'send failed');}
 })
 .catch(()=>{

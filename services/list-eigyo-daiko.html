@@ -106,7 +106,7 @@ btn.disabled=true;btn.textContent='送信中…';err.hidden=true;
 const payload={'希望プラン':'リスト営業代行 月額50,000円（税抜）','会社名':fd.get('company')||'','ご担当者名':fd.get('name')||'','メールアドレス':fd.get('email')||'','従業員数':fd.get('employees')||'','お問い合わせ内容':fd.get('message')||'','_subject':'リスト営業代行の申し込み','_template':'table','_captcha':'false'};
 const ep='https://formsubmit.co/ajax/'+['naoren.38','gmail.com'].join('@');
 fetch(ep,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)})
-.then(r=>r.json()).then(d=>{if(d&&(d.success===true||d.success==='true')){form.hidden=true;thanks.hidden=false;window.scrollTo({top:0,behavior:'smooth'});}else{throw new Error('send failed');}})
+.then(r=>r.json()).then(d=>{if(d&&(d.success===true||d.success==='true')){form.hidden=true;thanks.hidden=false;if(window.gtag)gtag('event','generate_lead',{currency:'JPY',value:50000,item_name:'リスト営業代行',page_path:location.pathname});window.scrollTo({top:0,behavior:'smooth'});}else{throw new Error('send failed');}})
 .catch(()=>{btn.disabled=false;btn.textContent='この内容で申し込む';
 const lines=['希望プラン: リスト営業代行 月額50,000円（税抜）','会社名: '+(fd.get('company')||''),'ご担当者名: '+(fd.get('name')||''),'メールアドレス: '+(fd.get('email')||''),'従業員数: '+(fd.get('employees')||''),'お問い合わせ内容: '+(fd.get('message')||'')];
 const mailto='mailto:'+['naoren.38','gmail.com'].join('@')+'?subject='+encodeURIComponent('リスト営業代行の申し込み')+'&body='+encodeURIComponent(lines.join('\n'));
